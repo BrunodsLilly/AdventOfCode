@@ -1,0 +1,9 @@
+project:
+  output-dir: _docs
+
+website:
+  title: "AdventOfCode"
+  site-url: "https://BrunodsLilly.github.io/AdventOfCode"
+  description: "AoC 2025"
+  repo-branch: main
+  repo-url: "https://github.com/BrunodsLilly/AdventOfCode"
